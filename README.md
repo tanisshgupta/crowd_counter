@@ -28,7 +28,7 @@ webcam feed to provide accurate crowd detection and counting.
 
     crowd_counter
     │
-    ├── crowd.jpg
+    ├── crowd.avif
     │
     ├── crowd.mp4
     │
