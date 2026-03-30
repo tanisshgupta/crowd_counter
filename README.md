@@ -26,7 +26,7 @@ webcam feed to provide accurate crowd detection and counting.
 
 ## 📁 Project Structure
 
-    Crowd-People-Counter
+    crowd_counter
     │
     ├── crowd.jpg
     │
@@ -43,11 +43,11 @@ webcam feed to provide accurate crowd detection and counting.
 
 ### Step 1: Clone the Repository
 
-    git clone https://github.com/tanisshgupta/Crowd_counter_.git
+    git clone https://github.com/tanisshgupta/crowd_counter_.git
 
 ### Step 2: Navigate to Project Folder
 
-    cd Crowd_Counter
+    cd crowd_counter
 
 ### Step 3: Install Dependencies
 
