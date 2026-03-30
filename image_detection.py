@@ -3,7 +3,7 @@ from ultralytics import YOLO
 
 model = YOLO("yolov8n.pt")
 
-image = cv2.imread("images/crowd.avif")
+image = cv2.imread("crowd.avif")
 
 results = model(image)
 
